@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malawi Music</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="flag-header">
+        <div class="red"></div>
+        <div class="black"></div>
+        <div class="green"></div>
+        <span>Malawi Music 🎵</span>
+    </div>
+</header>
+
+<div class="top-bar">
+    <input type="text" id="searchInput" placeholder="Search songs...">
+    <select id="categorySelect">
+        <option value="">All Categories</option>
+        <option value="Pop">Pop</option>
+        <option value="Gospel">Gospel</option>
+        <option value="HipHop">HipHop</option>
+        <option value="Traditional">Traditional</option>
+    </select>
+</div>
+
+<div class="container">
+    <h2>Upload Music</h2>
+    <input type="text" id="musicName" placeholder="Song Name">
+    <input type="text" id="musicCategory" placeholder="Category (Optional)">
+    <input type="file" id="musicFile" accept=".mp3">
+    <input type="file" id="musicImage" accept="image/*">
+    <button onclick="uploadMusic()">Upload</button>
+</div>
+
+<div class="container">
+    <h2>Music Library</h2>
+    <div class="music-list" id="musicList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
